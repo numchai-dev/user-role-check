@@ -1,0 +1,22 @@
+@BASE_URL = http://localhost:3001
+
+### User GET /users
+GET {{BASE_URL}}/users
+
+### User POST /users
+POST {{BASE_URL}}/users
+Content-Type: application/json
+
+{
+    "name": "Card",
+    "email": "card@gmail.com",
+    "role" : "user"
+}
+
+### User DELETE /users/:email
+DELETE {{BASE_URL}}/users/card@gmail.com
+x-user-role: admin
+
+### Me GET /me
+GET {{BASE_URL}}/me
+x-user-role: admin
